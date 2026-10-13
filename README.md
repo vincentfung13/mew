@@ -10,7 +10,7 @@ A custom implementation of a GPT-like language model developed entirely from scr
 
 - **Custom Tokenization**: Byte-Pair Encoding (BPE) implementation.
 - **Efficient Data Loading**: Memory-optimized Numpy batch loaders capable of handling massive memmap files.
-- **Neural Network Architecture**: Custom Transformer blocks, Rotary Positional Embeddings (RoPE), and linear layers built with PyTorch.
+- **Neural Network Architecture**: Custom Transformer blocks (with FlashAttention Triton kernels), Rotary Positional Embeddings (RoPE), and linear layers built with PyTorch.
 - **Optimizers**: Custom AdamW optimizer with learning rate scheduling.
 - **Generators**: Autoregressive text generation logic.
 - **Trainer**: Training loops with experiment tracking (W&B integration), seeded and exactly resumable data sampling.
